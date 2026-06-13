@@ -1,0 +1,22 @@
+{
+  "name": "testmu-playwright-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Playwright TypeScript tests for the TestMu AI Selenium Playground",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:cloud": "playwright test --config=playwright.testmu.config.ts",
+    "test:cloud:windows": "playwright test --config=playwright.testmu.config.ts --project=\"Windows 10 - Chrome\"",
+    "test:cloud:macos": "playwright test --config=playwright.testmu.config.ts --project=\"macOS Monterey - WebKit\"",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.0.0",
+    "dotenv": "^17.0.0",
+    "typescript": "^5.9.0"
+  }
+}
